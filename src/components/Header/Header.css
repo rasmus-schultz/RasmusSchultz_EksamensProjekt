@@ -1,0 +1,9 @@
+/* src/components/Header/Header.css */
+
+.elmt_Header_a16b7f0b {
+  width: 100%;
+  flex: 1;
+  
+  @container style(--layout: desktop) {
+  }
+}

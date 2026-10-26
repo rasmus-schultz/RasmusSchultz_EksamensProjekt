@@ -1,13 +1,15 @@
 # Estimat
 
 ## Mandag 2026-10-26
-Filer til alle sider og komponenter
+Opsætning X
 
-Fonts og farvekoder
+Filer til alle sider og komponenter X
 
-Billede filer
+Fonts og farvekoder X
 
-Issues
+Billede filer X
+
+Issues X
 
 ## Tirsdag 2026-10-27
 Backoffice
@@ -51,6 +53,7 @@ Rapport
 # Aktuelt
 
 ## Mandag 2026-10-26
+Filer, fonts, farvekoder, billeder, issues, opsætning af projekt og server.
 
 ## Tirsdag 2026-10-27
 

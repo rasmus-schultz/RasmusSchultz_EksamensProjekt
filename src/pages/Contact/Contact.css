@@ -1,0 +1,9 @@
+/* src/pages/Contact/Contact.css */
+
+.elmt_Contact_5732407e {
+  width: 100%;
+  flex: 1;
+  
+  @container style(--layout: desktop) {
+  }
+}

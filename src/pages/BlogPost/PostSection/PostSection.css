@@ -1,0 +1,9 @@
+/* src/pages/BlogPost/PostSection/PostSection.css */
+
+.elmt_PostSection_341da1e3 {
+  width: 100%;
+  flex: 1;
+  
+  @container style(--layout: desktop) {
+  }
+}

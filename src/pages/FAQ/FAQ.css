@@ -1,0 +1,9 @@
+/* src/pages/FAQ/FAQ.css */
+
+.elmt_FAQ_76991966 {
+  width: 100%;
+  flex: 1;
+  
+  @container style(--layout: desktop) {
+  }
+}

@@ -1,0 +1,9 @@
+/* src/components/SoMe/SoMe.css */
+
+.elmt_SoMe_72095c2d {
+  width: 100%;
+  flex: 1;
+  
+  @container style(--layout: desktop) {
+  }
+}

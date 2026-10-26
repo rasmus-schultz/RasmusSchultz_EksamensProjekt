@@ -10,8 +10,6 @@ import { NotFound } from "./pages/NotFound/NotFound";
 import { Login } from "./pages/Login/Login";
 import { Home } from "./pages/Home/Home";
 import { Backoffice } from "./pages/Backoffice/Backoffice";
-import { Menu } from "./pages/Menu/Menu";
-import { Booking } from "./pages/Booking/Booking";
 
 function Layout() {
   return (
@@ -35,8 +33,6 @@ const router = createBrowserRouter(
         }
       />
       <Route path="/login" element={<Login />} />
-      <Route path="/menu" element={<Menu />} />
-      <Route path="/booking" element={<Booking />} />
     </Route>,
   ),
 );

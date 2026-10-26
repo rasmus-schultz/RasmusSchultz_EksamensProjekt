@@ -1,0 +1,9 @@
+/* src/pages/BlogArchive/Subscribe/Subscribe.css */
+
+.elmt_Subscribe_f4ab5a87 {
+  width: 100%;
+  flex: 1;
+  
+  @container style(--layout: desktop) {
+  }
+}

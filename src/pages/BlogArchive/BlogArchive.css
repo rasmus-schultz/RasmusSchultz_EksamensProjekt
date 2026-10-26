@@ -1,0 +1,9 @@
+/* src/pages/BlogArchive/BlogArchive.css */
+
+.elmt_BlogArchive_9b1a2fa0 {
+  width: 100%;
+  flex: 1;
+  
+  @container style(--layout: desktop) {
+  }
+}

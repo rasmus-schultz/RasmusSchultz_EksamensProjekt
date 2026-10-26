@@ -50,10 +50,11 @@ export function ${fileName}() {
   const cssContent = `/* ${pathComment}.css */
 
 .${classname} {
-  width: 100%;
+width: 100%;
+flex: 1;
 
-   @container style(--layout: desktop) {
-   }
+@container style(--layout: desktop) {
+}
 }
 `;
 

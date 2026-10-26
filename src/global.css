@@ -1,16 +1,27 @@
 /* global.css */
 
-#root {
+body {
   --design-width: 390;
   @media screen and (min-width: 1440px) {
     --design-width: 1440;
     --layout: desktop;
   }
 
+  --col_main: rgb(0, 0, 0);
+  --col_secondary: #ffffff;
+  --col_highlight: #f07232;
+
+  font-family: "Quicksand", sans-serif;
+  text-align: center;
+  font-weight: 500;
 }
 
 .g_centre {
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
+}
+
+.heading {
+  font-family: "Cormorant", serif;
 }

@@ -4,7 +4,7 @@ import { createRoot } from "react-dom/client";
 import router from "./router";
 import { RouterProvider } from "react-router-dom";
 
-createRoot(document.getElementById("root")).render(
+createRoot(document.body).render(
   <StrictMode>
     <RouterProvider router={router} />
   </StrictMode>,

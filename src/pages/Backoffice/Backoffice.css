@@ -1,0 +1,9 @@
+/* src/pages/Backoffice/Backoffice.css */
+
+.elmt_Backoffice_2d51320d {
+  width: 100%;
+  flex: 1;
+  
+  @container style(--layout: desktop) {
+  }
+}

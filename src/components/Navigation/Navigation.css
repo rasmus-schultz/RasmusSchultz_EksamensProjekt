@@ -1,0 +1,9 @@
+/* src/components/Navigation/Navigation.css */
+
+.elmt_Navigation_764e3ecd {
+  width: 100%;
+  flex: 1;
+  
+  @container style(--layout: desktop) {
+  }
+}

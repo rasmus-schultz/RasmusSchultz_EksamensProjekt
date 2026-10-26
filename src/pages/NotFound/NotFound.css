@@ -1,0 +1,9 @@
+/* src/pages/NotFound/NotFound.css */
+
+.elmt_NotFound_36bbb3d4 {
+  width: 100%;
+  flex: 1;
+  
+  @container style(--layout: desktop) {
+  }
+}

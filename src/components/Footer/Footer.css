@@ -1,0 +1,9 @@
+/* src/components/Footer/Footer.css */
+
+.elmt_Footer_92f7684f {
+  width: 100%;
+  flex: 1;
+  
+  @container style(--layout: desktop) {
+  }
+}
