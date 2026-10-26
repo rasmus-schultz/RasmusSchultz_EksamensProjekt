@@ -1,0 +1,16 @@
+/* global.css */
+
+#root {
+  --design-width: 390;
+  @media screen and (min-width: 1440px) {
+    --design-width: 1440;
+    --layout: desktop;
+  }
+
+}
+
+.g_centre {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
