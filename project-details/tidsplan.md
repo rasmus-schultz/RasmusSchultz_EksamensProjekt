@@ -62,6 +62,8 @@ Filer, fonts, farvekoder, billeder, issues, opsætning af projekt og server.
 
 ## Tirsdag 2026-10-27
 
+Backoffice, login, Navigation WIP
+
 ## Onsdag 2026-10-28
 
 ## Torsdag 2026-10-29
