@@ -1,0 +1,9 @@
+/* src/pages/Backoffice/ModalDelete/ModalDelete.css */
+
+.elmt_ModalDelete_588e238d {
+width: 100%;
+flex: 1;
+
+@container style(--layout: desktop) {
+}
+}

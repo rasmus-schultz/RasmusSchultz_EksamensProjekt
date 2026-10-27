@@ -1,0 +1,9 @@
+/* src/pages/Backoffice/ModalBlog/ModalBlog.css */
+
+.elmt_ModalBlog_278e971c {
+width: 100%;
+flex: 1;
+
+@container style(--layout: desktop) {
+}
+}

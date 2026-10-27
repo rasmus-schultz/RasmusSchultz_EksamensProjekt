@@ -3,7 +3,31 @@
 .elmt_Backoffice_2d51320d {
   width: 100%;
   flex: 1;
-  
+  background-color: white;
+  color: black;
+  padding: 16px;
+  gap: 16px;
+
+  .box {
+    outline: 2px solid black;
+    border-radius: 16px;
+  }
+
+  .blogs {
+    gap: 16px;
+    padding: 16px;
+  }
+
+  .list {
+    padding: 8px;
+    gap: 8px;
+    width: 256px;
+  }
+
+  img {
+    width: 75%;
+  }
+
   @container style(--layout: desktop) {
   }
 }
