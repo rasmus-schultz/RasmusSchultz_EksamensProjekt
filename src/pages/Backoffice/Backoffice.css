@@ -13,19 +13,33 @@
     border-radius: 16px;
   }
 
+  button {
+    outline: 1px solid black;
+    padding: 8px;
+  }
+
   .blogs {
-    gap: 16px;
-    padding: 16px;
+    gap: 24px;
+    padding: 24px;
   }
 
   .list {
-    padding: 8px;
-    gap: 8px;
+    padding: 16px;
+    gap: 16px;
     width: 256px;
+  }
+
+  .btns {
+    gap: 8px;
   }
 
   img {
     width: 75%;
+  }
+
+  .modal {
+    position: fixed;
+    width: 75vw;
   }
 
   @container style(--layout: desktop) {

@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import { ReturnArrow } from "../../components/ReturnArrow/ReturnArrow";
 import "./Backoffice.css";
 import { apiGet } from "../../func/useApi";
+import { ModalDelete } from "./ModalDelete/ModalDelete";
+import { ModalBlog } from "./ModalBlog/ModalBlog";
 
 export function Backoffice() {
   const [deleting, setDeleting] = useState(null);
@@ -27,8 +29,36 @@ export function Backoffice() {
     <div className="elmt_Backoffice_2d51320d">
       <ReturnArrow />
 
+      {modal == "delete" && (
+        <ModalDelete
+          key={deleting}
+          reload={loadContent}
+          setModal={setModal}
+          deleting={deleting}
+          deletingName={deletingName}
+          setDeleting={setDeleting}
+        />
+      )}
+      {modal == "blog" && (
+        <ModalBlog
+          key={editing ? editing._id : "new"}
+          reload={loadContent}
+          setModal={setModal}
+          editing={editing}
+          setEditing={setEditing}
+        />
+      )}
+
       <div className="box blogs">
         <h2>Blogs</h2>
+        <button
+          onClick={() => {
+            setEditing(null);
+            setModal("blog");
+          }}
+        >
+          Add blog
+        </button>
 
         {blogsLoading ? (
           <div>Loading blogs...</div>
