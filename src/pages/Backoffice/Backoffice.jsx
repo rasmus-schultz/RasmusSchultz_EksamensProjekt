@@ -1,11 +1,11 @@
 // src/pages/Backoffice/Backoffice.jsx
 
 import { useEffect, useState } from "react";
-import { ReturnArrow } from "../../components/ReturnArrow/ReturnArrow";
 import "./Backoffice.css";
 import { apiGet } from "../../func/useApi";
 import { ModalDelete } from "./ModalDelete/ModalDelete";
 import { ModalBlog } from "./ModalBlog/ModalBlog";
+import { ReturnArrow } from "../../components/ReturnArrow/ReturnArrow";
 
 export function Backoffice() {
   const [deleting, setDeleting] = useState(null);
@@ -27,7 +27,7 @@ export function Backoffice() {
 
   return (
     <div className="elmt_Backoffice_2d51320d">
-      <ReturnArrow />
+      <ReturnArrow/>
 
       {modal == "delete" && (
         <ModalDelete

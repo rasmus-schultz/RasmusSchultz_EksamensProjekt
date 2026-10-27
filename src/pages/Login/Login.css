@@ -5,6 +5,10 @@
   flex: 1;
   padding-top: 32px;
 
+  .returnArrow {
+    --col: var(--col_secondary);
+  }
+
   form {
     width: 75%;
   }

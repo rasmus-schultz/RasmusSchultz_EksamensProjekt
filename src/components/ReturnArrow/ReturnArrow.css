@@ -1,7 +1,24 @@
 /* src/components/ReturnArrow/ReturnArrow.css */
 
-.elmt_ReturnArrow_d56c2834 {
+.elmt_ReturnArrow_a00b283b {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  --col: var(--col_main);
 
-@container style(--layout: desktop) {
-}
+  .text {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--col);
+  }
+  .icon {
+    mask-image: url("../../assets/icons/arrow-u-down-left.svg");
+    background-color: var(--col);
+    width: 32px;
+    aspect-ratio: 1;
+  }
+
+  @container style(--layout: desktop) {
+  }
 }
