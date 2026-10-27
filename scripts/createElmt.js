@@ -52,9 +52,6 @@ export function ${fileName}() {
 .${classname} {
 width: 100%;
 flex: 1;
-
-@container style(--layout: desktop) {
-}
 }
 `;
 

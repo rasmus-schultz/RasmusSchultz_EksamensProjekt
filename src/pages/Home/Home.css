@@ -3,8 +3,5 @@
 .elmt_Home_40629e95 {
   width: 100%;
   flex: 1;
-  background-color: blue;
 
-   @container style(--layout: desktop) {
-   }
 }
