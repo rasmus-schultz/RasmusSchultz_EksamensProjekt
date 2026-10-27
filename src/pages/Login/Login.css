@@ -3,7 +3,15 @@
 .elmt_Login_bdc46e94 {
   width: 100%;
   flex: 1;
-  
+  padding-top: 32px;
+
+  form {
+    width: 75%;
+  }
+  .error {
+    color: red;
+  }
+
   @container style(--layout: desktop) {
   }
 }

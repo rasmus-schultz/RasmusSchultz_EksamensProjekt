@@ -1,6 +1,7 @@
 # Estimat
 
 ## Mandag 2026-10-26
+
 Opsætning X
 
 Filer til alle sider og komponenter X
@@ -12,6 +13,7 @@ Billede filer X
 Issues X
 
 ## Tirsdag 2026-10-27
+
 Backoffice
 
 Login
@@ -38,9 +40,11 @@ Contact
 
 Home
 
+Desktop version del 1
+
 ## Fredag 2026-10-30
 
-Desktop version
+Desktop version del 2
 
 Cleanup
 
@@ -53,6 +57,7 @@ Rapport
 # Aktuelt
 
 ## Mandag 2026-10-26
+
 Filer, fonts, farvekoder, billeder, issues, opsætning af projekt og server.
 
 ## Tirsdag 2026-10-27
