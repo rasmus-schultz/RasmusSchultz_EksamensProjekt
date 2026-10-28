@@ -41,6 +41,31 @@
   }
 
   &.front {
+    .img {
+      background-image:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 1)),
+        url("../../assets/img/studio.jpg");
+      background-size: 200%;
+      padding: 100px 37px;
+      gap: 16px;
+
+      .preTitle {
+        font-weight: 700;
+        font-size: 24px;
+      }
+      .title {
+        font-weight: 700;
+        font-size: 48px;
+      }
+    }
+    .awards {
+      padding: 50px 64px;
+      gap: 40px;
+
+      img {
+        width: 100%;
+      }
+    }
   }
 
   @container style(--layout: desktop) {

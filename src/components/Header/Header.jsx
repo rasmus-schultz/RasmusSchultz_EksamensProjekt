@@ -24,7 +24,7 @@ export function Header() {
 
   return (
     <div className={`elmt_Header_a16b7f0b ${pathFirst ? "default" : "front"}`}>
-      {pathFirst && (
+      {pathFirst ? (
         <>
           <h1 className="g_h title">{pathFirst}</h1>
 
@@ -42,6 +42,25 @@ export function Header() {
                 <span className="pathLast">{pathLast}</span>
               </>
             )}
+          </div>
+        </>
+      ) : (
+        <>
+          <div className="img">
+            <div className="preTitle">CINESTAR STUDIO</div>
+            <h1 className="g_h title">
+              FILM & TV <br /> <span className="g_highlight">PRODUKTION</span>
+            </h1>
+            <p className="desc">
+              Vi skaber levende fortællinger, der fanger dit publikum. Fra idé
+              til færdigt produkt leverer vi professionelle film- og
+              tv-løsninger, der gør din historie uforglemmelig.
+            </p>
+          </div>
+          <div className="awards">
+            <img src="./src/assets/awards/award1.png" alt="2023 Sun Dance Film Festival award" />
+            <img src="./src/assets/awards/award2.png" alt="2023 Los Angeles film award" />
+            <img src="./src/assets/awards/award3.png" alt="2023 Sun Dance Film Festival award.. again" />
           </div>
         </>
       )}

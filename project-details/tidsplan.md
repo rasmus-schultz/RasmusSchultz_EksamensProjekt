@@ -20,7 +20,7 @@ Login X
 
 Navigation X
 
-Header
+Header X
 
 Footer
 
@@ -66,7 +66,7 @@ Backoffice, login, Navigation WIP
 
 ## Onsdag 2026-10-28
 
-Navigation
+Navigation, Header
 
 ## Torsdag 2026-10-29
 
