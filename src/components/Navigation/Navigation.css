@@ -12,7 +12,7 @@
     width: 190px;
     aspect-ratio: 190 / 43;
   }
-  
+
   .btn {
     mask-image: url("../../assets/icons/burger-menu.svg");
     width: 40px;
@@ -21,9 +21,45 @@
   }
   &.open .btn {
     mask-image: url("../../assets/icons/cross.svg");
+    z-index: 2;
   }
 
   .navBar {
+    display: none;
     position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    background-color: var(--col_main);
+    padding-top: 64px;
+    padding-left: 39px;
+    align-items: flex-start;
+    gap: 16px;
+
+    .navLink {
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--col_secondary);
+      
+    }
+    .navLink.active {
+      color: var(--col_highlight);
+    }
+  }
+  &.open .navBar {
+    display: flex;
+  }
+
+  @container style(--layout: desktop) {
+    .navBar {
+      display: flex;
+      position: static;
+      transform: translate(0, 0);
+    }
+    .btn {
+      display: none;
+    }
   }
 }

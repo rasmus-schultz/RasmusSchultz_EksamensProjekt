@@ -6,9 +6,9 @@ body {
     --design-width: 1440;
     --layout: desktop;
   }
-  /* 
+  /*
   @container style(--layout: desktop) {
-  } 
+  }
   */
 
   --col_main: rgb(0, 0, 0);

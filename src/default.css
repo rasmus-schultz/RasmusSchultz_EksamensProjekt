@@ -78,6 +78,13 @@ button {
   background: none;
 }
 
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
 body {
   min-height: 100vh;
 }
