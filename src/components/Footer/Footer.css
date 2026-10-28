@@ -2,8 +2,29 @@
 
 .elmt_Footer_92f7684f {
   width: 100%;
-  flex: 1;
-  
-  @container style(--layout: desktop) {
+  padding: 26px 12px;
+  position: relative;
+  gap: 37px;
+
+  .backgroundImg {
+    mask-image: url("../../assets/img/liquifer.png");
+    background-color: rgb(31, 31, 31);
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    z-index: -1;
+  }
+
+  .logo {
+    background-image: url("../../assets/img/logo.png");
+    width: 204px;
+    aspect-ratio: 204 / 46;
+  }
+
+  p {
+    font-weight: 400;
+    font-size: 18px;
   }
 }
