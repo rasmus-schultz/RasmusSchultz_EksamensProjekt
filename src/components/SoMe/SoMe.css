@@ -2,8 +2,33 @@
 
 .elmt_SoMe_72095c2d {
   width: 100%;
-  flex: 1;
-  
-  @container style(--layout: desktop) {
+  padding: 50px 20px;
+
+  .header {
+    gap: 20px;
+
+    .title {
+      font-weight: 700;
+      font-size: 32px;
+    }
+    .details {
+      font-weight: 700;
+      font-size: 20px;
+      line-height: 30px;
+      color: var(--col_highlight);
+    }
+  }
+
+  .links {
+    padding: 36px 0;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 16px;
+
+    .link {
+      font-weight: 700;
+      font-size: 24px;
+    }
   }
 }

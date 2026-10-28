@@ -17,6 +17,10 @@
 
   line-height: 100%;
 
+  font-family: inherit;
+  color: inherit;
+
+  /*
   --all_max: 2;
   --all_min: 0.5;
 
@@ -43,6 +47,7 @@
     calc(100vw * var(--font-size) / var(--design-width)),
     calc(var(--font-size) * var(--font-size_max) * 1px)
   );
+  */
 }
 
 /* Container elements */
@@ -76,13 +81,6 @@ button {
   cursor: pointer;
   border: none;
   background: none;
-}
-
-button,
-input,
-textarea,
-select {
-  font-family: inherit;
 }
 
 body {
