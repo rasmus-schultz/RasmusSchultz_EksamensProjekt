@@ -2,8 +2,47 @@
 
 .elmt_Header_a16b7f0b {
   width: 100%;
-  flex: 1;
-  
+
+  &.default {
+    height: 289px;
+    position: relative;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 20px;
+    gap: 16px;
+
+    &::before {
+      content: "";
+      background-image:
+        linear-gradient(rgba(31, 31, 31, 0.75), rgba(31, 31, 31, 0.875)),
+        url("../../assets/img/studio.jpg");
+      filter: grayscale(100%);
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      position: absolute;
+      z-index: -1;
+    }
+
+    .title {
+      font-weight: 700;
+      font-size: 38px;
+    }
+    .path {
+      font-weight: 700;
+      font-size: 22px;
+      flex-direction: row;
+      gap: 0.3em;
+    }
+    .pathLast {
+      color: var(--col_highlight);
+    }
+  }
+
+  &.front {
+  }
+
   @container style(--layout: desktop) {
   }
 }

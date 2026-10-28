@@ -38,7 +38,7 @@ const router = createBrowserRouter(
       />
       <Route path="/login" element={<Login />} />
       <Route path="/blog-archive" element={<BlogArchive />} />
-      <Route path="/blog-post" element={<BlogPost />} />
+      <Route path="/blog-archive/blog" element={<BlogPost />} />
       <Route path="/faq" element={<FAQ />} />
       <Route path="/contact" element={<Contact />} />
     </Route>,

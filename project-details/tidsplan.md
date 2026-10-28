@@ -18,7 +18,7 @@ Backoffice X
 
 Login X
 
-Navigation
+Navigation X
 
 Header
 
@@ -65,6 +65,8 @@ Filer, fonts, farvekoder, billeder, issues, opsætning af projekt og server.
 Backoffice, login, Navigation WIP
 
 ## Onsdag 2026-10-28
+
+Navigation
 
 ## Torsdag 2026-10-29
 
