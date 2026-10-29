@@ -61,7 +61,8 @@ ol,
 li,
 nav,
 form,
-label {
+label,
+button {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -81,7 +82,6 @@ a {
 button {
   cursor: pointer;
   border: none;
-  background: none;
 }
 img {
   width: 100%;

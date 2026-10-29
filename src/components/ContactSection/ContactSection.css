@@ -24,25 +24,6 @@
     }
   }
 
-  .intro {
-    text-align: start;
-    align-items: start;
-    font-weight: 700;
-
-    .preTitle {
-      font-size: 20px;
-      margin-bottom: 8px;
-    }
-    .title {
-      font-size: 32px;
-      margin-bottom: 16px;
-    }
-    .desc {
-      font-weight: 500;
-      font-size: 20px;
-    }
-  }
-
   .details {
     align-items: start;
     width: 100%;
