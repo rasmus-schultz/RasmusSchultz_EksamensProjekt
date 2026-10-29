@@ -5,6 +5,9 @@ import "./Login.css";
 import { useNavigate } from "react-router-dom";
 import { apiPost } from "../../func/useApi";
 import { ReturnArrow } from "../../components/ReturnArrow/ReturnArrow";
+import { Navigation } from "../../components/Navigation/Navigation";
+import { Header } from "../../components/Header/Header";
+import { Footer } from "../../components/Footer/Footer";
 
 export function Login() {
   const navigate = useNavigate();
@@ -34,25 +37,32 @@ export function Login() {
 
   return (
     <div className="elmt_Login_bdc46e94">
-      <ReturnArrow />
+      <Navigation />
+      <Header />
 
-      <form className="g_form" onSubmit={handleSubmit}>
-        <label>
-          Email
-          <input type="email" name="email" required />
-        </label>
+      <section className="loginSection">
+        <div className="g_highlight preTitle">LOGIN</div>
+        <h2 className="g_h title">BACKOFFICE</h2>
 
-        <label>
-          Adgangskode
-          <input type="password" name="password" required />
-        </label>
+        <form className="g_form" onSubmit={handleSubmit}>
+          <input type="email" name="email" required placeholder="Email" />
 
-        <button type="submit" disabled={loading}>
-          {loading ? "Logging in..." : "Log ind"}
-        </button>
+          <input
+            type="password"
+            name="password"
+            required
+            placeholder="Password"
+          />
 
-        {error && <p className="error">{error}</p>}
-      </form>
+          <button type="submit" disabled={loading}>
+            {loading ? "Logging in..." : "Log ind"}
+          </button>
+
+          {error && <p className="error">{error}</p>}
+        </form>
+      </section>
+
+      <Footer />
     </div>
   );
 }

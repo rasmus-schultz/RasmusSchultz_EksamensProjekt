@@ -4,10 +4,7 @@ import "./Header.css";
 
 const pathTranslations = [
   ["blog-archive", "BLOG ARKIV"],
-  ["blog", "BLOG"],
-  ["faq", "FAQ"],
   ["contact", "KONTAKT"],
-  ["login", "LOGIN"],
 ];
 
 export function Header() {
@@ -58,9 +55,18 @@ export function Header() {
             </p>
           </div>
           <div className="awards">
-            <img src="./src/assets/awards/award1.png" alt="2023 Sun Dance Film Festival award" />
-            <img src="./src/assets/awards/award2.png" alt="2023 Los Angeles film award" />
-            <img src="./src/assets/awards/award3.png" alt="2023 Sun Dance Film Festival award.. again" />
+            <img
+              src="./src/assets/awards/award1.png"
+              alt="2023 Sun Dance Film Festival award"
+            />
+            <img
+              src="./src/assets/awards/award2.png"
+              alt="2023 Los Angeles film award"
+            />
+            <img
+              src="./src/assets/awards/award3.png"
+              alt="2023 Sun Dance Film Festival award.. again"
+            />
           </div>
         </>
       )}

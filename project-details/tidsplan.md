@@ -70,6 +70,6 @@ Navigation, Header, Footer, SoMe
 
 ## Torsdag 2026-10-29
 
-BlogArchive, BlogPost, FAQ, Contact
+BlogArchive, BlogPost, FAQ, Contact, Login CSS
 
 ## Fredag 2026-10-30

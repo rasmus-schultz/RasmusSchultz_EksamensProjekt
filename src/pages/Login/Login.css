@@ -3,17 +3,25 @@
 .elmt_Login_bdc46e94 {
   width: 100%;
   flex: 1;
-  padding-top: 32px;
 
-  .returnArrow {
-    --col: var(--col_secondary);
-  }
+  .loginSection {
+    font-weight: 700;
+    padding: 50px 20px;
+    width: 100%;
+    align-items: start;
 
-  form {
-    width: 75%;
-  }
-  .error {
-    color: red;
+    .preTitle {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+    .title {
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .error {
+      color: red;
+    }
   }
 
   @container style(--layout: desktop) {
