@@ -1,10 +1,10 @@
-// src/pages/Contact/ContactSection/ContactSection.jsx
+// src/components/ContactSection/ContactSection.jsx
 
 import { useState } from "react";
 import "./ContactSection.css";
-import { apiPost } from "../../../func/useApi";
+import { apiPost } from "../../func/useApi";
 
-export function ContactSection() {
+export function ContactSection({ front = false }) {
   const [sent, setSent] = useState(false);
 
   function handleSubmit(event) {
@@ -22,14 +22,19 @@ export function ContactSection() {
   }
 
   return (
-    <section className="elmt_ContactSection_489bab8e">
+    <section className={`elmt_ContactSection_b051bda4 ${front && "front"}`}>
       <div className="intro">
         <div className="g_highlight preTitle">KONTAKT</div>
-        <h2 className="g_h title">TØV IKKE MED AT TAGE KONTAKT</h2>
+
+        <h2 className="g_h title">
+          {front ? `BOOK EN SAMTALE MED OS` : `TØV IKKE MED AT TAGE KONTAKT`}
+        </h2>
         <p className="desc">
-          Har du spørgsmål eller brug for mere information om vores tjenester og
+          {front
+            ? `Har du spørgsmål eller brug for mere information om vores tjenester og
           processer? Vores team står klar til at hjælpe dig. Kontakt os, og lad
-          os tage en uforpligtende samtale om dine behov og idéer.
+          os tage en uforpligtende samtale om dine behov og idéer.`
+            : `Har du spørgsmål eller ønsker du at vide mere om, hvordan vi kan hjælpe med dit næste projekt? Udfyld formularen, og vi kontakter dig hurtigst muligt. Vi ser frem til at samarbejde med dig!`}
         </p>
       </div>
 

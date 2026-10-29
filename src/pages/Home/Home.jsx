@@ -1,5 +1,6 @@
 // src/pages/Home/Home.jsx
 
+import { ContactSection } from "../../components/ContactSection/ContactSection";
 import { Footer } from "../../components/Footer/Footer";
 import { Header } from "../../components/Header/Header";
 import { Navigation } from "../../components/Navigation/Navigation";
@@ -12,6 +13,7 @@ export function Home() {
       <Navigation />
       <Header />
       <SoMe />
+      <ContactSection front={true} />
       <Footer />
     </div>
   );

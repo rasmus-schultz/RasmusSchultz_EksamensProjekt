@@ -1,9 +1,28 @@
-/* src/pages/Contact/ContactSection/ContactSection.css */
+/* src/components/ContactSection/ContactSection.css */
 
-.elmt_ContactSection_489bab8e {
+.elmt_ContactSection_b051bda4 {
   width: 100%;
   padding: 100px 20px;
   gap: 48px;
+
+  &.front {
+    gap: 100px;
+    position: relative;
+
+    &::before {
+      content: "";
+      background-image:
+        linear-gradient(var(--col_main), rgba(31, 31, 31, 0.875)),
+        url("../../assets/img/studie2.jpg");
+      filter: grayscale(100%);
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      position: absolute;
+      z-index: -1;
+    }
+  }
 
   .intro {
     text-align: start;
@@ -43,13 +62,13 @@
     }
 
     .phone::before {
-      mask-image: url("../../../assets/icons/phone.svg");
+      mask-image: url("../../assets/icons/phone.svg");
     }
     .address::before {
-      mask-image: url("../../../assets/icons/map-marker.svg");
+      mask-image: url("../../assets/icons/map-marker.svg");
     }
     .email::before {
-      mask-image: url("../../../assets/icons/email.svg");
+      mask-image: url("../../assets/icons/email.svg");
     }
   }
 

@@ -1,10 +1,10 @@
 // src/pages/Contact/Contact.jsx
 
+import { ContactSection } from "../../components/ContactSection/ContactSection";
 import { Footer } from "../../components/Footer/Footer";
 import { Header } from "../../components/Header/Header";
 import { Navigation } from "../../components/Navigation/Navigation";
 import "./Contact.css";
-import { ContactSection } from "./ContactSection/ContactSection";
 
 export function Contact() {
   return (
