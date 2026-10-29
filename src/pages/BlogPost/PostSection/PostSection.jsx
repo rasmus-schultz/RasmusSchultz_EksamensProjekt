@@ -54,13 +54,15 @@ export function PostSection() {
   return (
     <div className="elmt_PostSection_341da1e3">
       <img src={blog.image} alt={blog.title} />
-      <h2 className="g_highlight">{blog.title}</h2>
-      <div className="date">Oprettet d. {date}</div>
+      <div className="text">
+        <h2 className="g_highlight">{blog.title}</h2>
+        <div className="date">Oprettet d. {date}</div>
 
-      <div className="sentences">
-        {text.split(/(?<=\.)\s+/).map((sentence, index) => (
-          <p key={index}>{sentence}</p>
-        ))}
+        <div className="sentences">
+          {text.split(/(?<=\.)\s+/).map((sentence, index) => (
+            <p key={index}>{sentence}</p>
+          ))}
+        </div>
       </div>
     </div>
   );

@@ -3,4 +3,20 @@
 .elmt_PostSection_341da1e3 {
   width: 100%;
   padding: 100px 20px;
+  font-size: 20px;
+
+  .text {
+    padding: 0 18px;
+    padding-top: 30px;
+    text-align: start;
+    align-items: flex-start;
+
+    .date {
+      font-size: 15px;
+      margin-bottom: 20px;
+    }
+    .sentences {
+      gap: 20px;
+    }
+  }
 }
