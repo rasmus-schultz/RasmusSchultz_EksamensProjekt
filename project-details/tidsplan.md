@@ -28,7 +28,7 @@ SoMe X
 
 ## Onsdag 2026-10-28
 
-BlogArchive
+BlogArchive X
 
 BlogPost
 
@@ -69,5 +69,7 @@ Backoffice, login, Navigation WIP
 Navigation, Header, Footer, SoMe
 
 ## Torsdag 2026-10-29
+
+BlogArchive
 
 ## Fredag 2026-10-30

@@ -26,7 +26,7 @@ export function SoMe() {
       </div>
       <div className="links">
         {links.map(([name, link]) => (
-          <a className="g_h link" href={`https://www.${link}.com`}>{name}</a>
+          <a key={link} className="g_h link" href={`https://www.${link}.com`}>{name}</a>
         ))}
       </div>
     </div>

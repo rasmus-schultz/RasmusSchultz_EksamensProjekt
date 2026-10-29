@@ -2,8 +2,24 @@
 
 .elmt_BlogSection_40c3e5d9 {
   width: 100%;
-  flex: 1;
-  
-  @container style(--layout: desktop) {
+  padding: 0 18px;
+  padding-top: 50px;
+  gap: 48px;
+
+  .blogPost {
+    padding: 20px;
+    font-size: 20px;
+    gap: 42px;
+    border: 1px solid #99999963;
+    align-items: flex-start;
+    text-align: start;
+
+    button {
+      color: var(--col_highlight);
+      border: 1px solid var(--col_highlight);
+      padding: 18px 56px;
+      font-weight: 700;
+      font-size: 20px;
+    }
   }
 }
