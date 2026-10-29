@@ -32,7 +32,7 @@ BlogArchive X
 
 BlogPost X
 
-FAQ
+FAQ X
 
 Contact
 
@@ -70,6 +70,6 @@ Navigation, Header, Footer, SoMe
 
 ## Torsdag 2026-10-29
 
-BlogArchive, BlogPost
+BlogArchive, BlogPost, FAQ
 
 ## Fredag 2026-10-30

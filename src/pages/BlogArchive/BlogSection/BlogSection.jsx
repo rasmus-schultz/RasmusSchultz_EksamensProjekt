@@ -16,7 +16,7 @@ export function BlogSection() {
   }, []);
 
   return (
-    <div className="elmt_BlogSection_40c3e5d9">
+    <section className="elmt_BlogSection_40c3e5d9">
       {blogs.map((blog) => (
         <div className="blogPost" key={blog._id}>
           <img src={blog.image} alt={blog.title} />
@@ -29,6 +29,6 @@ export function BlogSection() {
           </button>
         </div>
       ))}
-    </div>
+    </section>
   );
 }

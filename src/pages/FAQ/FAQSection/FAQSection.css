@@ -1,0 +1,82 @@
+/* src/pages/FAQ/FAQSection/FAQSection.css */
+
+.elmt_FAQSection_49cae1e4 {
+  width: 100%;
+  margin-top: 100px;
+  padding: 0 20px;
+
+  .intro {
+    align-items: flex-start;
+    text-align: start;
+    font-weight: 700;
+
+    .preTitle {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+    .title {
+      font-size: 32px;
+      margin-bottom: 16px;
+    }
+    .desc {
+      font-weight: 500;
+      font-size: 20px;
+    }
+
+    margin-bottom: 30px;
+  }
+
+  .faqs {
+    width: 100%;
+    gap: 30px;
+
+    .accordion {
+      width: 100%;
+      gap: 30px;
+
+      .question {
+        background-color: var(--col_secondary);
+        color: var(--col_main);
+        font-weight: 700;
+        font-size: 20px;
+        padding: 23px 15px;
+        width: 100%;
+        text-align: start;
+        position: relative;
+
+        &::after {
+          content: "";
+          mask-image: url("../../../assets/icons/chevron.svg");
+          background-color: var(--col_main);
+          aspect-ratio: 1;
+          width: 48px;
+          position: absolute;
+          right: 15px;
+          top: 50%;
+          transform: translate(0, -50%);
+        }
+      }
+      .answer {
+        display: none;
+        font-weight: 400;
+        font-size: 20px;
+      }
+
+      &.open {
+        .question {
+          background-color: var(--col_highlight);
+          color: var(--col_secondary);
+
+          &::after {
+            background-color: var(--col_secondary);
+            transform: translate(0, -50%) rotate(180deg);
+          }
+        }
+
+        .answer {
+          display: flex;
+        }
+      }
+    }
+  }
+}
