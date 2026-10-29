@@ -19,7 +19,7 @@ export function BlogSection() {
     <div className="elmt_BlogSection_40c3e5d9">
       {blogs.map((blog) => (
         <div className="blogPost" key={blog._id}>
-          <img src={blog.image} alt="" />
+          <img src={blog.image} alt={blog.title} />
           <p>
             <span className="g_highlight">{blog.title}</span> <br /> <br />{" "}
             {blog.teaser}

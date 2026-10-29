@@ -2,8 +2,5 @@
 
 .elmt_PostSection_341da1e3 {
   width: 100%;
-  flex: 1;
-  
-  @container style(--layout: desktop) {
-  }
+  padding: 100px 20px;
 }
