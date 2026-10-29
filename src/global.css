@@ -14,6 +14,7 @@ body {
   --col_main: rgb(0, 0, 0);
   --col_secondary: #ffffff;
   --col_highlight: #f07232;
+  --col_active: #f29d38;
 
   font-family: "Quicksand", sans-serif;
   text-align: center;
@@ -84,4 +85,15 @@ body {
 .g_section {
   padding: 100px 20px;
   gap: 30px;
+}
+
+.g_liquifer {
+  mask-image: url("./assets/img/liquifer.png");
+  background-color: rgb(31, 31, 31);
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: -1;
 }

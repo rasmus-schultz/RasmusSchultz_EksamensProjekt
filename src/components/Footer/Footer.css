@@ -6,17 +6,6 @@
   position: relative;
   gap: 37px;
 
-  .backgroundImg {
-    mask-image: url("../../assets/img/liquifer.png");
-    background-color: rgb(31, 31, 31);
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: 0;
-    bottom: 0;
-    z-index: -1;
-  }
-
   .logo {
     background-image: url("../../assets/img/logo.png");
     width: 204px;

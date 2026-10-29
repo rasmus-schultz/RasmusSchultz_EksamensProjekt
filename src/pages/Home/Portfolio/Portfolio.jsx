@@ -16,6 +16,7 @@ export function Portfolio() {
     setCurrentImage(
       (prev) => (prev + direction + images.length) % images.length,
     );
+    console.log(currentImage);
   }
 
   return (
@@ -31,6 +32,31 @@ export function Portfolio() {
       >
         <button className="arrow left" onClick={() => changeImage(-1)} />
         <button className="arrow right" onClick={() => changeImage(1)} />
+      </div>
+
+      <div className="indicators">
+        {images.map((image, index) => (
+          <div
+            key={index}
+            className={`ball ${index == currentImage && "active"}`}
+          />
+        ))}
+      </div>
+
+      <div className="text">
+        <p>
+          Her præsenterer vi et udvalg af de produktioner, vi er stolte af at
+          have skabt. Hvert projekt fortæller sin unikke historie og illustrerer
+          vores ambition om at levere høj kvalitet, originalitet og visuel
+          gennemslagskraft. Gå på opdagelse, og lad dig inspirere af vores
+          arbejde.
+        </p>
+        <p>
+          Hvert projekt fortæller sin unikke historie og illustrerer vores
+          ambition om at levere høj kvalitet, originalitet og visuel
+          gennemslagskraft.
+        </p>
+        <p>Gå på opdagelse, og lad dig inspirere af vores arbejde.</p>
       </div>
     </div>
   );

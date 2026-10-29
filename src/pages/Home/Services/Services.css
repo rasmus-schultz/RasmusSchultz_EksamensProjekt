@@ -1,6 +1,41 @@
 /* src/pages/Home/Services/Services.css */
 
 .elmt_Services_03363610 {
-width: 100%;
-flex: 1;
+  width: 100%;
+  position: relative;
+
+  .g_sectionHeader {
+    align-items: center;
+    text-align: center;
+  }
+
+  .services {
+    width: 100%;
+    gap: 30px;
+
+    .service {
+      gap: 25px;
+      flex-direction: row;
+      width: 100%;
+      padding: 20px 0;
+
+      .icon {
+        background-color: var(--col_highlight);
+        min-width: 96px;
+        aspect-ratio: 1;
+      }
+
+      .text {
+        gap: 24px;
+
+        .title {
+          font-weight: 700;
+          font-size: 20px;
+        }
+        .desc {
+          font-size: 18px;
+        }
+      }
+    }
+  }
 }

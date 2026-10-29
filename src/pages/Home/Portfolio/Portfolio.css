@@ -19,13 +19,41 @@
 
       &::after {
         content: "";
-        display: block;
-        width: 40px;
+        width: 75%;
         aspect-ratio: 1;
-        background-color: var(--col_highlight);
-
+        background-color: var(--col_active);
         mask-image: url("../../../assets/icons/chevron.svg");
       }
+
+      &.left::after {
+        transform: rotate(90deg);
+      }
+      &.right::after {
+        transform: rotate(-90deg);
+      }
     }
+  }
+
+  .indicators {
+    flex-direction: row;
+    gap: 10px;
+
+    .ball {
+      background-color: #9999995e;
+      width: 20px;
+      aspect-ratio: 1;
+      border-radius: 100%;
+
+      &.active {
+        background-color: var(--col_active);
+      }
+    }
+  }
+
+  .text {
+    font-weight: 700;
+    font-size: 20px;
+
+    gap: 1em;
   }
 }
