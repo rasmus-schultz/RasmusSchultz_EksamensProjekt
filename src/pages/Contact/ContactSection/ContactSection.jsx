@@ -1,0 +1,52 @@
+// src/pages/Contact/ContactSection/ContactSection.jsx
+
+import { useState } from "react";
+import "./ContactSection.css";
+import { apiPost } from "../../../func/useApi";
+
+export function ContactSection() {
+  const [sent, setSent] = useState(false);
+
+  function handleSubmit(event) {
+    event.preventDefault();
+    const formData = new FormData(event.target);
+    const data = Object.fromEntries(formData.entries());
+
+    apiPost("message", data)
+      .then(() => {
+        setSent(true);
+      })
+      .catch((error) => {
+        console.error("Could not post message:", error);
+      });
+  }
+
+  return (
+    <section className="elmt_ContactSection_489bab8e">
+      <div className="intro">
+        <div className="g_highlight preTitle">KONTAKT</div>
+        <h2 className="g_h title">TØV IKKE MED AT TAGE KONTAKT</h2>
+        <p className="desc">
+          Har du spørgsmål eller brug for mere information om vores tjenester og
+          processer? Vores team står klar til at hjælpe dig. Kontakt os, og lad
+          os tage en uforpligtende samtale om dine behov og idéer.
+        </p>
+      </div>
+
+      <ul className="details">
+        <li className="phone">+45 12 34 56 78</li>
+        <li className="address">Fotovej 66, 8456 Cineby</li>
+        <li className="email"> cinestar@production.dk</li>
+      </ul>
+
+      {sent && <div className="sent">Din besked er sendt!</div>}
+      <form className="g_form" onSubmit={handleSubmit}>
+        <input required type="text" name="name" placeholder="Navn" />
+        <input required type="email" name="email" placeholder="Email" />
+        <input required type="text" name="subject" placeholder="Emne" />
+        <textarea required rows={6} name="description" placeholder="Besked" />
+        <button type="submit">Send besked</button>
+      </form>
+    </section>
+  );
+}

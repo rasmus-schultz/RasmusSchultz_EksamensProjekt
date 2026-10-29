@@ -22,7 +22,7 @@ export function ModalDelete({
   }
 
   return (
-    <div className="elmt_ModalDelete_588e238d g_centre g_form modal">
+    <div className="elmt_ModalDelete_588e238d g_centre modal">
       <h1>Delete {deletingName}?</h1>
       <div className="buttons">
         <button className="del" onClick={handleDelete}>

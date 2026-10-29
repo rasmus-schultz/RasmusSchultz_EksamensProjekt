@@ -33,7 +33,7 @@ export function ModalBlog({ reload, setModal, editing, setEditing }) {
 
   return (
     <div className="elmt_ModalBlog_278e971c">
-      <form className="g_centre g_form modal" onSubmit={handleSubmit}>
+      <form className="g_centre modal" onSubmit={handleSubmit}>
         <label>
           Title
           <input
