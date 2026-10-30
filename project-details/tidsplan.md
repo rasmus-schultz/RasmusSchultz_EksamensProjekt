@@ -74,4 +74,4 @@ BlogArchive, BlogPost, FAQ, Contact, Login CSS, Home 4/7
 
 ## Fredag 2026-10-30
 
-Home 5/7
+Home 6/7

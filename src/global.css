@@ -2,7 +2,7 @@
 
 body {
   --design-width: 390;
-  @media screen and (min-width: 1440px) {
+  @media screen and (min-width: 1024px) {
     --design-width: 1440;
     --layout: desktop;
   }
