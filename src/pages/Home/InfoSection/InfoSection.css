@@ -14,7 +14,6 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      padding: 0;
       border: none;
       cursor: pointer;
 
@@ -32,7 +31,6 @@
         aspect-ratio: 1;
       }
     }
-
     iframe {
       width: 100%;
       height: 100%;
@@ -41,14 +39,39 @@
     }
   }
 
-  .desc {
+  .vidDesc {
     font-weight: 500;
   }
-
+  .statisticContainer {
+    width: 100%;
+    justify-content: center;
+    gap: inherit;
+  }
   .statistic {
     .number {
       font-size: 40px;
       color: var(--col_highlight);
+    }
+  }
+
+  @container style(--layout: desktop) {
+    padding: 90px;
+
+    .g_sectionHeading {
+      align-items: center;
+      text-align: center;
+    }
+    h3 {
+      display: none;
+    }
+    .vidDesc {
+      margin-bottom: 19px;
+    }
+    .statisticContainer {
+      flex-direction: row;
+      gap: 0;
+      width: 75%;
+      justify-content: space-around;
     }
   }
 }

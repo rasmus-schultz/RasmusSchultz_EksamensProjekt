@@ -36,21 +36,23 @@ export function InfoSection() {
         TØV IKKE MED AT VÆLGE CINESTAR TIL DIT NÆSTE FILM-PROJEKT
       </h3>
 
-      <p className="desc">
+      <p className="vidDesc">
         Hos Cinestar kombinerer vi vores passion for historiefortælling med et
         skarpt øje for detaljen. Med moderne udstyr og et erfarent team sikrer
         vi, at din produktion løfter sig fra skitse til strålende slutresultat –
         hver gang.
       </p>
 
-      <div className="statistic">
-        <div className="number">250+</div>
-        <div>FILM PRODUKTION</div>
-      </div>
+      <div className="statisticContainer">
+        <div className="statistic">
+          <div className="number">250+</div>
+          <div>FILM PRODUKTION</div>
+        </div>
 
-      <div className="statistic">
-        <div className="number">78+</div>
-        <div>MUSIK VIDEO</div>
+        <div className="statistic">
+          <div className="number">78+</div>
+          <div>MUSIK VIDEO</div>
+        </div>
       </div>
     </section>
   );
