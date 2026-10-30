@@ -31,7 +31,7 @@ export function Login() {
       localStorage.setItem("token", token);
       navigate("/");
     } catch (error) {
-      setError(error.message);
+      setError("Incorrect Information");
     }
   }
 
@@ -43,7 +43,6 @@ export function Login() {
       <section className="loginSection">
         <div className="g_highlight preTitle">LOGIN</div>
         <h2 className="g_h title">BACKOFFICE</h2>
-
         <form className="g_form" onSubmit={handleSubmit}>
           <input type="email" name="email" required placeholder="Email" />
 
@@ -57,9 +56,8 @@ export function Login() {
           <button type="submit" disabled={loading}>
             {loading ? "Logging in..." : "Log ind"}
           </button>
-
-          {error && <p className="error">{error}</p>}
         </form>
+        {error && <p className="error">{error}</p>}
       </section>
 
       <Footer />

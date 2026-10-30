@@ -40,14 +40,6 @@
   }
 
   @container style(--layout: desktop) {
-    .g_sectionHeading {
-      .preTitle {
-        font-size: 40px;
-      }
-      .title {
-        font-size: 36px;
-      }
-    }
     .services {
       flex-direction: row;
       flex-wrap: wrap;

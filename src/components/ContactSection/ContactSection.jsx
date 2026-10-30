@@ -45,7 +45,6 @@ export function ContactSection({ front = false }) {
           <li className="email"> cinestar@production.dk</li>
         </ul>
 
-        {sent && <div className="sent">Din besked er sendt!</div>}
         <form className="g_form" onSubmit={handleSubmit}>
           <input required type="text" name="name" placeholder="Navn" />
           <input required type="email" name="email" placeholder="Email" />
@@ -53,6 +52,7 @@ export function ContactSection({ front = false }) {
           <textarea required rows={6} name="description" placeholder="Besked" />
           <button type="submit">Send besked</button>
         </form>
+        {sent && <div className="sent">Din besked er sendt!</div>}
       </div>
     </section>
   );

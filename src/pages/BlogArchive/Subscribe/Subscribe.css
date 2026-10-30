@@ -49,6 +49,7 @@
       border: 1px solid var(--col_highlight);
       font-weight: 700;
       color: var(--col_highlight);
+      justify-content: center;
     }
   }
 
