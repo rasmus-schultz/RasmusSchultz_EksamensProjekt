@@ -62,7 +62,7 @@ body {
   }
 }
 
-.g_sectionHeader {
+.g_textSection {
   text-align: start;
   align-items: start;
   font-weight: 700;
@@ -74,7 +74,7 @@ body {
   }
   .title {
     font-size: 32px;
-    margin-bottom: 24px;
+    margin-bottom: 16px;
   }
   .desc {
     font-weight: 500;
@@ -84,7 +84,7 @@ body {
 
 .g_section {
   padding: 100px 20px;
-  gap: 30px;
+  gap: 32px;
 }
 
 .g_liquifer {

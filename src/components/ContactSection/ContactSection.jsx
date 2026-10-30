@@ -23,7 +23,7 @@ export function ContactSection({ front = false }) {
 
   return (
     <section className={`elmt_ContactSection_b051bda4 ${front && "front"}`}>
-      <div className="g_sectionHeader">
+      <div className="g_textSection">
         <div className="preTitle">KONTAKT</div>
 
         <h2 className="g_h title">
