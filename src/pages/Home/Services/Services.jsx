@@ -30,7 +30,7 @@ export function Services() {
     <div className="elmt_Services_03363610 g_section">
       <div className="g_liquifer" />
 
-      <div className="g_textSection">
+      <div className="g_sectionHeading">
         <div className="g_highlight preTitle">SERVICE</div>
         <h2 className="g_h title">HVILKEN SERVICE TILBYDER VI ?</h2>
       </div>

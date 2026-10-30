@@ -7,7 +7,7 @@ export function InfoSection() {
 
   return (
     <section className="elmt_InfoSection_d713a87a g_section">
-      <div className="g_textSection">
+      <div className="g_sectionHeading">
         <div className="g_highlight preTitle">CINESTAR STUDIO</div>
         <h2 className="g_h title">HAR DU EN IDÉ TIL DIT NÆSTE PROJEKT ?</h2>
         <p className="desc">

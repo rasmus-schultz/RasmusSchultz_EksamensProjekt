@@ -21,7 +21,7 @@ export function Portfolio() {
 
   return (
     <div className="elmt_Portfolio_cc85bea2 g_section">
-      <div className="g_textSection">
+      <div className="g_sectionHeading">
         <div className="g_highlight preTitle">PORTFOLIO</div>
         <h2 className="g_h title">UDVALGTE PROJEKTER</h2>
       </div>

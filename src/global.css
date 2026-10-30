@@ -62,7 +62,12 @@ body {
   }
 }
 
-.g_textSection {
+.g_section {
+  padding: 100px 20px;
+  gap: 32px;
+}
+
+.g_sectionHeading {
   text-align: start;
   align-items: start;
   font-weight: 700;
@@ -80,11 +85,6 @@ body {
     font-weight: 500;
     font-size: 20px;
   }
-}
-
-.g_section {
-  padding: 100px 20px;
-  gap: 32px;
 }
 
 .g_liquifer {
