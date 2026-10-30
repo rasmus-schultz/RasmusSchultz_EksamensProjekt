@@ -12,7 +12,7 @@ const links = [
 
 export function SoMe() {
   return (
-    <div className="elmt_SoMe_72095c2d">
+    <section className="elmt_SoMe_72095c2d">
       <div className="header">
         <div className="g_h title">
           HAR DU EN IDÉ I TANKERNE? <br />
@@ -26,9 +26,11 @@ export function SoMe() {
       </div>
       <div className="links">
         {links.map(([name, link]) => (
-          <a key={link} className="g_h link" href={`https://www.${link}.com`}>{name}</a>
+          <a key={link} className="g_h link" href={`https://www.${link}.com`}>
+            {name}
+          </a>
         ))}
       </div>
-    </div>
+    </section>
   );
 }

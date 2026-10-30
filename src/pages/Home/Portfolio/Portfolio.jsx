@@ -19,7 +19,7 @@ export function Portfolio() {
   }
 
   return (
-    <div className="elmt_Portfolio_cc85bea2 g_section">
+    <section className="elmt_Portfolio_cc85bea2 g_section">
       <div className="g_sectionHeading">
         <div className="g_highlight preTitle">PORTFOLIO</div>
         <h2 className="g_h title">UDVALGTE PROJEKTER</h2>
@@ -77,6 +77,6 @@ export function Portfolio() {
         </p>
         <p>Gå på opdagelse, og lad dig inspirere af vores arbejde.</p>
       </div>
-    </div>
+    </section>
   );
 }

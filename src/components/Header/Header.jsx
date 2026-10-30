@@ -20,7 +20,9 @@ export function Header() {
   const pathLast = translatedPath.at(-1) || null;
 
   return (
-    <div className={`elmt_Header_a16b7f0b ${pathFirst ? "default" : "front"}`}>
+    <section
+      className={`elmt_Header_a16b7f0b ${pathFirst ? "default" : "front"}`}
+    >
       {pathFirst ? (
         <>
           <h1 className="g_h title">{pathFirst}</h1>
@@ -70,6 +72,6 @@ export function Header() {
           </div>
         </>
       )}
-    </div>
+    </section>
   );
 }

@@ -44,6 +44,7 @@ body {
   width: 100%;
 
   > * {
+    width: 100%;
     background-color: rgba(0, 0, 0, 0);
     border-style: solid;
     border-color: #ffffffcc;
@@ -96,4 +97,10 @@ body {
   top: 0;
   bottom: 0;
   z-index: -1;
+}
+
+@container style(--layout: desktop) {
+  body > * > section {
+    border-bottom: 1px solid var(--col_highlight);
+  }
 }

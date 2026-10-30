@@ -27,7 +27,7 @@ const services = [
 
 export function Services() {
   return (
-    <div className="elmt_Services_03363610 g_section">
+    <section className="elmt_Services_03363610 g_section">
       <div className="g_liquifer" />
 
       <div className="g_sectionHeading">
@@ -49,6 +49,6 @@ export function Services() {
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 }
