@@ -8,3 +8,5 @@ Det ville gøres samme møde som der bliver hentet blogs.
 Hvis jeg havde lidt mere tid, ville den blive 100% færdig, da der kun mangles et element og responsivt CSS, men jeg skal lige hurtigt sende denne ind nu og skrive min rapport!
 
 Jeg har som tilvalg lavet login til backoffice.
+
+Jeg har prøvet at optimere projektet så godt som jeg kunne, inden for den tid givet, ved fx. at genbruge styling og elementer.
