@@ -23,7 +23,9 @@
       z-index: -1;
     }
   }
-
+  .contactContainer {
+    width: 100%;
+  }
   .details {
     align-items: start;
     width: 100%;
@@ -55,5 +57,37 @@
 
   .sent {
     color: rgb(0, 255, 0);
+  }
+
+  @container style(--layout: desktop) {
+    padding: 40px 75px;
+
+    &.front {
+      &::before {
+        background-image:
+          linear-gradient(var(--col_main), rgba(0, 0, 0, 0.75)),
+          url("../../assets/img/studie2.jpg");
+      }
+    }
+    .contactContainer {
+      flex-direction: row-reverse;
+      justify-content: space-between;
+
+      .details {
+        width: auto;
+      }
+      .g_form {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        width: 50%;
+      }
+      .g_form textarea {
+        grid-column: 1 / -1;
+      }
+      .g_form button {
+        grid-column: 1 / -1;
+      }
+    }
   }
 }

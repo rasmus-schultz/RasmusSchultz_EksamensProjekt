@@ -103,4 +103,20 @@ body {
   body > * > section {
     border-bottom: 1px solid var(--col_highlight);
   }
+
+  .g_sectionHeading {
+    align-items: center;
+    text-align: center;
+    .preTitle {
+      font-size: 40px;
+    }
+    .title {
+      font-size: 36px;
+    }
+    .desc {
+      font-weight: 400;
+      font-size: 24px;
+      text-align: center;
+    }
+  }
 }

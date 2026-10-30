@@ -38,20 +38,22 @@ export function ContactSection({ front = false }) {
         </p>
       </div>
 
-      <ul className="details">
-        <li className="phone">+45 12 34 56 78</li>
-        <li className="address">Fotovej 66, 8456 Cineby</li>
-        <li className="email"> cinestar@production.dk</li>
-      </ul>
+      <div className="contactContainer">
+        <ul className="details">
+          <li className="phone">+45 12 34 56 78</li>
+          <li className="address">Fotovej 66, 8456 Cineby</li>
+          <li className="email"> cinestar@production.dk</li>
+        </ul>
 
-      {sent && <div className="sent">Din besked er sendt!</div>}
-      <form className="g_form" onSubmit={handleSubmit}>
-        <input required type="text" name="name" placeholder="Navn" />
-        <input required type="email" name="email" placeholder="Email" />
-        <input required type="text" name="subject" placeholder="Emne" />
-        <textarea required rows={6} name="description" placeholder="Besked" />
-        <button type="submit">Send besked</button>
-      </form>
+        {sent && <div className="sent">Din besked er sendt!</div>}
+        <form className="g_form" onSubmit={handleSubmit}>
+          <input required type="text" name="name" placeholder="Navn" />
+          <input required type="email" name="email" placeholder="Email" />
+          <input required type="text" name="subject" placeholder="Emne" />
+          <textarea required rows={6} name="description" placeholder="Besked" />
+          <button type="submit">Send besked</button>
+        </form>
+      </div>
     </section>
   );
 }
