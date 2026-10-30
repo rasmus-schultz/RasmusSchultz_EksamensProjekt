@@ -38,4 +38,32 @@
       }
     }
   }
+
+  @container style(--layout: desktop) {
+    .g_sectionHeading {
+      .preTitle {
+        font-size: 40px;
+      }
+      .title {
+        font-size: 36px;
+      }
+    }
+    .services {
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 0;
+
+      .service {
+        width: 50%;
+        height: 238px;
+        padding: 0;
+        gap: 12.5%;
+        justify-content: center;
+
+        .text {
+          max-width: 223px;
+        }
+      }
+    }
+  }
 }
