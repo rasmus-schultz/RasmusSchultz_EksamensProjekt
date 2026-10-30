@@ -11,4 +11,4 @@ Jeg har som tilvalg lavet login til backoffice.
 
 Jeg har prøvet at optimere projektet så godt som jeg kunne, inden for den tid givet, ved fx. at genbruge styling og elementer.
 
-AI er blevet brugt til at stille spørgsmål. Mest vedrørende CSS problemer, men også nogle gange til hvordan noget gøres optimalt i JS.
+AI er blevet brugt til at stille spørgsmål. Mest for at løse CSS problemer, men også nogle gange til hvordan noget gøres optimalt i JSX.
