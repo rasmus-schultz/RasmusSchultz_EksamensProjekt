@@ -75,3 +75,9 @@ BlogArchive, BlogPost, FAQ, Contact, Login CSS, Home 4/7
 ## Fredag 2026-10-30
 
 Home 6/7
+
+Responsiveness: Navigation, Header, InfoSection, Portfolio, Services, ContactSection, Global styling
+
+Bug fixes
+
+Favicon
